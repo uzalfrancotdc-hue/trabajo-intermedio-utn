@@ -32,7 +32,7 @@ body{
     position: sticky;
     top: 0;
     z-index: 10;
-    align-items: cente;
+    align-items: center;
    
     
     
@@ -45,6 +45,8 @@ body{
     color: white;
     gap: 10px;
     align-items: center;
+    
+    
 }
 
 .contenedor-anclas-header{
@@ -53,6 +55,7 @@ body{
     color: white;
     gap: 10px;
     align-items: center;
+    padding: 0px 15px;
     
     
 }
@@ -60,7 +63,7 @@ body{
     
 
 
-.boton-buscar{
+.boton-buscar-header{
     display: flex;
     border: none;
     background-color: black;
@@ -68,6 +71,7 @@ body{
     font-size: 48px;
     flex-direction: row;
     align-items: center;
+    padding: 0px 25px;
 }
 
 a{
@@ -83,12 +87,12 @@ a{
     flex-direction: row;
     align-items:center;
     gap: 25px;
+    justify-content: center;
+    
     
     
     
 }    
-
-
 
 
 
@@ -100,38 +104,48 @@ a{
    
 }
 
+
+
+.boton-pruebaAI{
+     border:none;
+   border-radius: 20px;
+   background-color:#2C2C2C;
+   color:white;
+   width: auto;
+   min-height: 40px;
+   display: flex;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
+   padding: 0px 20px;
+}
+
 .enlace-chat{
    border: none;
    border-radius: 20px;
    background-color: white;
    color: black;
    width:auto;
-   height: 36px;
+   min-height: 40px;
    display: flex;
    justify-content: center;
    flex-direction: row;
    align-items: center;
-   padding: 0px 20px;
-   
-   
-
+   padding: 0px 20px; 
 }
 
-.boton-derecho{
-   border:none;
-   border-radius: 20px;
-   background-color:#2C2C2C;
-   color:white;
-   width: auto;
-   height: 36px;
-   display: flex;
-   justify-content: center;
-   flex-direction: row;
-   align-items: center;
-   padding: 0px 20px;
-   
-
+.boton-oculto{
+    display: flex;
+    display: none;
+    border: none;
+    background-color: black;
+    color:#666666;
+    font-size: 48px;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px 25px;
 }
+
 
 .hero{
     
@@ -140,26 +154,21 @@ a{
     background-color: #000000;
     padding: 32px;
     color: white;
-    align-items: center;
+    align-items: stretch;
     gap: 50px;
     
-    
-    
-  
 }
 
     
-
 .contenedora-texto{
-    flex: 1;
      display: flex;
     flex-direction: column;
     justify-content:end;
+    flex: 1;
     gap: 25px;
     align-items:start;
     position: sticky;
     top: 64px;
-    
     
      }
 
@@ -175,7 +184,7 @@ a{
 .imagen-hero{
     border-radius: 5px;
     width: 100%;
-    height: auto;
+    
 }
 
 h1{
@@ -189,12 +198,55 @@ span{
 
 .anclas-hero{
     display: flex;
-    flex-direction: row;
-    align-items: end;
-    justify-content:start;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
     gap: 12px;
+    width: 100%;
 
 }
+
+.enlace-chat-chatGPT{
+    gap: 5px;
+}
+
+.bi bi-arrow-up-right{
+    color: black;
+    
+}
+
+.enlace-chat-chatGPT{
+     border: none;
+   border-radius: 20px;
+   background-color: white;
+   color: black;
+   width:auto;
+   min-height: 40px;
+   display: flex;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
+   padding: 0px 20px;
+}
+
+
+
+ .boton-derecho{
+   border:none;
+   border-radius: 20px;
+   background-color:#2C2C2C;
+   color:white;
+   width: auto;
+   min-height: 40px;
+   display: flex;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
+   padding: 0px 20px;
+   
+}  
+
+
 
 .seccion-encuentra-solucion{
     display: flex;
@@ -224,23 +276,27 @@ h2{
     display: flex;
     flex-direction: row;
     justify-content:start;
-    color: white;
+    align-items: stretch;
+     color: white;
     gap: 25px;
     padding: 20px 0px;
-     width: 100%;
-     height: auto;
+    width: 100%;
+    height: auto;
+    
     
 }
 
-.tarjeta-1{
-    padding: 8px;
+.tarjeta{
     display: flex;
     flex-direction:column;
     background-color:#1F1F1F ;
     border-radius: 10px;
     border:none;
-    height: auto;
-    max-width: 400px;
+    padding: 8px;
+    flex: 1;
+    min-width:0;
+    
+    
     
     }
 
@@ -254,10 +310,17 @@ h2{
     flex: 1;
     
     
+    
+}
+
+.contenedor-anclatarjetas{
+    display: flex;
+    flex-direction:row;
+    margin-top: auto;
 }
 
 .ancla-tarjetas{
-     border: none;
+   border: none;
    border-radius: 20px;
    background-color: white;
    color: black;
@@ -266,7 +329,8 @@ h2{
    display: flex;
    justify-content:center;
    align-items:center;
-   margin-top: 0;
+   gap: 5px;
+   
    
 }
 
@@ -287,10 +351,12 @@ h2{
 .lectura-tarjeta{
     display: flex;
     flex-direction: column;
-    justify-content:start;
     gap: 30px;
+    width: 100%;
     flex: 1;
 }
+
+
 
 .lista-tarjeta{
     display: flex;
@@ -298,12 +364,10 @@ h2{
     gap: 15px;
      padding: 16px 0px 16px 16px;
     font-size: 14px;
+    
 }
 
-.contenedor-anclatarjetas{
-    margin-top: auto;
-   
-}
+
 
 .contenedor-piepagina{
     display: flex;
@@ -356,9 +420,286 @@ h2{
 
 
 
+@media screen and (max-width:2000px){
+
+    .cabeza-pagina{
+        max-width:1440px;
+        margin: 0 auto;
+    }
+
+    .hero{
+        display: flex;
+        flex-direction: row;
+        max-width: 1440px;
+        margin: 0 auto;
+        
+    }
+
+    .contenedor-piepagina{
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+
+    .links-nav{
+        gap: 50px;
+
+    }
+
+    
+    .contenedor-tarjetas{
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 30px 0px;
+        max-width: 1440px;
+        
+        
+    }
+
+    .contenedor-anclatarjetas{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+         width: 100%;
+         
+ 
+    }
+
+    .contenido-tarjeta{
+        display: flex;
+        flex-direction:column ;
+        
+    }
+
+    .contenedor-anclatarjetas{
+        margin-top: auto;
+    }
+
+    .ancla-tarjetas{
+        width: 100%;
+        
+    }
+
+}
+
+    
+ @media screen and (max-width:1200px){
+    .cuerpo-pagina{
+        padding: 0px;
+    }
+
+ 
+    
+    .links-nav{
+        display: none;
+    }
+
+    .boton-oculto{
+        display: flex;
+        align-items: center;
+    }
+
+    .contenedora-texto{
+        display: flex;
+        flex-direction: column;
+        position:static;
+        justify-content:start;
+        align-items: start;
+       
+    }
+
+    
+    
+    .titulo-seccion-hero{
+        font-size: 54px;
+    }
 
 
     
+    .anclas-hero{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contenedor-anclatarjetas{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+         
+ 
+    }
+
+
+ } 
+
+@media screen and (max-width:800px){
+   .cabeza-pagina{
+        display: flex;
+        position:fixed
+    }
+
+    .hero{
+        display: flex;
+        flex-direction: column;
+        padding: 75px 32px 32px 32px;
+    }
+
+    .anclas-hero{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+    }
+
+    .titulo-seccion-hero{
+        font-size: 44px;
+    }
+
+     
+    .titulos{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    } 
+
+    .contenedor-tarjetas{
+        display: flex;
+        flex-direction: column;
+        align-items:center;
+        width: auto;
+       
+    }
+
+    .tarjeta{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        flex-basis: 100%;
+        
+    }
+
+    .contenedor-piepagina{
+        display: flex;
+        flex-direction:column;
+        gap: 25px;
+    }
+
+    .anclas-piepagina{
+        display: flex;
+        gap: 20px;
+    }
+
+    .boton-derecho-piepagina{
+        margin-bottom: 20px;
+    }
+    
+}
+    
+
+
+
+
+@media screen and (max-width:500px) {
+    
+     
+     .cuerpo-pagina{
+         padding:0px;
+     }
+
+     .links-nav{
+        display: none;
+        
+
+     }
+
+     
+     .botonera-navegador{
+        display: none;
+    }
+
+     
+.hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+.contenedora-texto{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 0px 0px 50px;
+        
+    }
+
+    
+
+.contenedor-tarjetas{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+.titulos{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+.contenedor-piepagina{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+       
+     }
+
+.anclas-piepagina{
+        display: flex;
+        flex-direction:row;
+        gap: 30px;
+    }
+
+.boton-derecho-piepagina{
+    margin-bottom: 20px;
+}    
+
+.anclas-hero{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width:100%;
+        max-height:100px;
+        }
+
+.titulo-seccion-hero{
+        font-size: 39px;
+    }
+
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
 
 
 
