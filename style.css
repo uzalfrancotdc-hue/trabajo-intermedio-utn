@@ -269,7 +269,10 @@ h2 {
 }
 
 .texto-informativo {
+    max-width: 550px;
     line-height: 28px;
+    text-align: center;
+    align-items: center;
 }
 
 .contenedor-tarjetas {
